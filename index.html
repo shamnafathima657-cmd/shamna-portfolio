@@ -1,0 +1,751 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shamna Fathima | Data Analyst & Data Scientist Portfolio</title>
+    <meta name="description" content="Portfolio of Shamna Fathima, Data Analyst and Data Scientist. Specializing in Machine Learning, Deep Learning, SQL, Python, Excel, and Power BI.">
+    <meta name="keywords" content="Data Science, Machine Learning, Deep Learning, Data Analytics, Python, SQL, Power BI, Portfolio, Shamna Fathima">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Background Canvas -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Header Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">&lt;</span>Shamna<span class="logo-accent"> /&gt;</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#education" class="nav-link">Education</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <i class="fa-solid fa-circle-nodes"></i> Data Analyst | Data Scientist
+                    </div>
+                    <h1 class="hero-title">
+                        Hi, I'm <span class="gradient-text">Shamna Fathima </span>
+                    </h1>
+                    <h2 class="hero-subtitle">
+                        I build <span id="typewriter"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        I am a Data Analyst and Data Scientist with an interest in data analysis, machine learning, and AI. I enjoy learning new skills, building real-world projects, and using data to solve problems and support better decision-making.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <span class="btn-text">View My Projects</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="assets/docs/resume.pdf" target="_blank" class="btn btn-secondary" id="download-resume-btn">
+                            <span class="btn-text">Download Resume</span>
+                            <i class="fa-solid fa-download"></i>
+                        </a>
+                    </div>
+                    <div class="hero-socials">
+                        <a href="https://github.com/shamnafathima657-cmd" target="_blank" aria-label="GitHub Profile">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/shamna-fathima/" target="_blank" aria-label="LinkedIn Profile">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:shamnafathima657@gmail.com" aria-label="Email Me">
+                            <i class="fa-regular fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="blob-frame">
+                        <img src="assets/images/profile.jpg" alt="Shamna Fathima " class="profile-img">
+                    </div>
+                    <div class="floating-badge badge-1">
+                        <i class="fa-brands fa-python python-icon"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="floating-badge badge-2">
+                        <i class="fa-solid fa-chart-line math-icon"></i>
+                        <span>Machine Learning</span>
+                    </div>
+                    <div class="floating-badge badge-3">
+                        <i class="fa-solid fa-database db-icon"></i>
+                        <span>SQL & Power BI</span>
+                    </div>
+                    <div class="floating-badge badge-4">
+                        <i class="fa-solid fa-chart-line math-icon"></i>
+                        <span>Deep Learning</span>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll Down">
+                    <div class="mouse">
+                        <div class="wheel"></div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">About Me</span>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-card intro-card">
+                        <h3>Profile Summary</h3>
+                        <p>
+                            I completed my Bachelor of Commerce in Computer Application and developed an interest in data and technology. To build my skills, I pursued a Diploma in AI and Data Science, Where i gaining practical skills in data analysis, machine learning, and deep learning through hands-on projects.
+                            
+                            As a fresher, I enjoy working with Python, SQL, Excel, and Power BI to analyze data and build real-world projects. I am always eager to learn new technologies, improve my skills, and take on new challenges.
+                            
+                            My goal is to start my career as a Data Analyst or Data Scientist and continue growing by developing innovative, data-driven solutions that create value for businesses and society. 
+                        </p>
+                    </div>
+
+                    <div class="about-card stats-card-container">
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="6">0</span>
+                            <span class="stat-label">Hands-on Projects</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-number" data-target="10">0</span>
+                            <span class="stat-label">Tech Skills Mastered</span>
+                        </div>
+                    </div>
+                
+                    <div class="about-card focus-card">
+                        <h3>Areas of Core Focus</h3>
+                        <ul class="focus-list">
+                            <li><i class="fa-solid fa-circle-check"></i> <strong>Machine Learning:</strong> Creating predictive systems using regression, classification, and ensemble methods.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> <strong>Deep Learning:</strong> Exploring neural network architectures for structured and unstructured data.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> <strong>Data Analytics:</strong> Conducting EDA, cleaning, preprocessing, and hypothesis testing.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> <strong>Business Intelligence:</strong> Designing professional Power BI and Excel interactive dashboards.</li>
+                            <li><i class="fa-solid fa-circle-check"></i> <strong>Streamlit Web Apps:</strong> Deploying machine learning models as usable, interactive web tools.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Capabilities</span>
+                    <h2 class="section-title">My Tech Stack & Skills</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="skills-layout">
+                    <!-- Technical Skills -->
+                    <div class="skills-column">
+                        <h3 class="skills-column-title"><i class="fa-solid fa-code"></i> Technical Expertise</h3>
+                        <div class="skills-grid">
+                            <div class="skill-card">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-brands fa-python python-color"></i> Python Programming</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-card">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-database sql-color"></i> SQL Queries & Database</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 85%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-brain ml-color"></i> Machine Learning</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 85%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-network-wired dl-color"></i> Deep Learning & AI</span>
+                                    <span class="skill-percentage">75%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 75%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-chart-pie bi-color"></i> Power BI Dashboards</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 80%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-regular fa-file-excel excel-color"></i> MS Excel Advanced</span>
+                                    <span class="skill-percentage">85%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 85%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-chart-simple eda-color"></i> Exploratory Data Analysis</span>
+                                    <span class="skill-percentage">90%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 90%"></div>
+                                </div>
+                            </div>
+
+                            <div class="skill-card">
+                                <div class="skill-info">
+                                    <span class="skill-name"><i class="fa-solid fa-rocket deploy-color"></i> Streamlit Deployment</span>
+                                    <span class="skill-percentage">80%</span>
+                                </div>
+                                <div class="skill-progress-bg">
+                                    <div class="skill-progress-bar" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="skills-column">
+                        <h3 class="skills-column-title"><i class="fa-solid fa-users"></i> Soft Skills & Methods</h3>
+                        <div class="soft-skills-grid">
+                            <div class="soft-skill-badge">
+                                <div class="soft-skill-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                                <h4>Analytical Thinking</h4>
+                                <p>Breaking complex problems into solvable data-driven steps.</p>
+                            </div>
+                            <div class="soft-skill-badge">
+                                <div class="soft-skill-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+                                <h4>Problem Solving</h4>
+                                <p>Troubleshooting anomalies, handling imbalanced datasets, and selecting ideal metrics.</p>
+                            </div>
+                            <div class="soft-skill-badge">
+                                <div class="soft-skill-icon"><i class="fa-solid fa-clock"></i></div>
+                                <h4>Time Management</h4>
+                                <p>Prioritizing tasks and building iterations efficiently.</p>
+                            </div>
+                            <div class="soft-skill-badge">
+                                <div class="soft-skill-icon"><i class="fa-solid fa-sliders"></i></div>
+                                <h4>Adaptability</h4>
+                                <p>Quickly picking up new tools, libraries, and industrial requirements.</p>
+                            </div>
+                            <div class="soft-skill-badge">
+                                <div class="soft-skill-icon"><i class="fa-solid fa-people-group"></i></div>
+                                <h4>Teamwork</h4>
+                                <p>Collaborating in cross-functional squads to align business and technical needs.</p>
+                            </div>
+                            <div class="soft-skill-badge">
+                                <div class="soft-skill-icon"><i class="fa-solid fa-comments"></i></div>
+                                <h4>Communication</h4>
+                                <p>Explaining visual metrics to non-technical stakeholders clearly.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Portfolio</span>
+                    <h2 class="section-title">My Projects</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <!-- Filters -->
+                <div class="project-filters">
+                    <button class="filter-btn active" data-filter="all">All Projects</button>
+                    <button class="filter-btn" data-filter="ml">ML & DL</button>
+                    <button class="filter-btn" data-filter="analytics">Data Analytics & BI</button>
+                    <button class="filter-btn" data-filter="clustering">Unsupervised Learning</button>
+                </div>
+
+                <!-- Project Grid -->
+                <div class="projects-grid" id="projects-grid">
+                    <article class="project-card loading-card" data-category="all">
+                        <div class="project-img-container analytics-bg">
+                            <div class="project-badge">Loading GitHub</div>
+                        </div>
+                        <div class="project-info-content">
+                            <h3 class="project-card-title">Loading your GitHub projects…</h3>
+                            <p class="project-card-desc">Your public repositories will appear here automatically when the page loads.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section section-padding">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Background</span>
+                    <h2 class="section-title">Education</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2026</div>
+                        <div class="timeline-content">
+                            <h3>Diploma in AI and Data Science</h3>
+                            <span class="institution">IQJITA Innovative LLP</span>
+                            <p class="timeline-details">
+                                Specialized in machine learning models, deep learning networks, data engineering, statistical learning, and Python pipelines. Focused heavily on practical deployment and real-world database queries.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2022 - 2025</div>
+                        <div class="timeline-content">
+                            <h3>Bachelor of Commerce in Computer Application</h3>
+                            <span class="institution">University of Calicut</span>
+                            <p class="timeline-details">
+                                Blended commercial administration principles with software systems, database management, and business statistics. Graduated with a deep understanding of standard corporate accounting and information tools.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Let's Work Together</span>
+                    <h2 class="section-title">Contact Me</h2>
+                    <div class="section-underline"></div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info-card">
+                        <h3>Get In Touch</h3>
+                        <p>Feel free to reach out if you are looking for a dedicated Data Professional, have a project opportunity, or just want to connect!</p>
+                        
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="detail-text">
+                                    <span>Location</span>
+                                    <p>Malappuram, Kerala, India</p>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-item">
+                                <div class="detail-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="detail-text">
+                                    <span>Email</span>
+                                    <p><a href="mailto:shamnafathima657@gmail.com">shamnafathima657@gmail.com</a></p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-social-pills">
+                            <a href="https://github.com/shamnafathima657-cmd" target="_blank" class="social-pill github-pill">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://www.linkedin.com/in/shamna-fathima/" target="_blank" class="social-pill linkedin-pill">
+                                <i class="fa-brands fa-linkedin"></i> LinkedIn
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-card">
+                        <h3>Send a Message</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" required placeholder=" ">
+                                <label for="name">Your Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" required placeholder=" ">
+                                <label for="email">Your Email</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="text" id="subject" required placeholder=" ">
+                                <label for="subject">Subject</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" required rows="5" placeholder=" "></textarea>
+                                <label for="message">Your Message</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary form-submit-btn">
+                                <span class="btn-text">Send Message</span>
+                                <i class="fa-regular fa-paper-plane"></i>
+                            </button>
+                            <div id="form-status" class="form-status-msg"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Demo Modals -->
+    <!-- Road Accident Demo Modal -->
+    <div id="demo-modal-road-accident" class="demo-modal">
+        <div class="demo-modal-content glass-card">
+            <span class="demo-modal-close" data-close="road-accident">&times;</span>
+            <h2 class="demo-modal-title"><i class="fa-solid fa-car-burst"></i> Road Accident Hotspots Simulator</h2>
+            <div class="demo-modal-underline"></div>
+            
+            <div class="demo-grid">
+                <div class="demo-panel-controls">
+                    <h3>Simulation Inputs</h3>
+                    <div class="demo-control-group">
+                        <label for="severity-filter">Accident Severity</label>
+                        <select id="severity-filter">
+                            <option value="all">All Severities</option>
+                            <option value="fatal">Fatal Only</option>
+                            <option value="serious">Serious</option>
+                            <option value="slight">Slight</option>
+                        </select>
+                    </div>
+                    <div class="demo-control-group">
+                        <label for="weather-filter">Weather Condition</label>
+                        <select id="weather-filter">
+                            <option value="all">All Conditions</option>
+                            <option value="fine">Fine / Clear</option>
+                            <option value="rain">Raining / Wet</option>
+                            <option value="fog">Fog / Mist</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="demo-panel-results">
+                    <h3>Interactive Visual Analytics</h3>
+                    <div class="demo-mini-kpi">
+                        <div class="demo-kpi-box">
+                            <span class="kpi-num" id="accident-count">1,240</span>
+                            <span class="kpi-lbl">Total Accidents</span>
+                        </div>
+                        <div class="demo-kpi-box">
+                            <span class="kpi-num" id="casualty-rate">1.42</span>
+                            <span class="kpi-lbl">Avg. Casualties</span>
+                        </div>
+                    </div>
+                    
+                    <div class="demo-chart-area">
+                        <span class="chart-title">Hotspots Correlation Graph</span>
+                        <div class="accident-bars" id="accident-chart-bars">
+                            <!-- JS will inject dynamic bar SVGs or elements -->
+                            <div class="chart-bar-container"><span class="bar-label">Urban Junction</span><div class="chart-bar-bg"><div class="chart-bar-fill" style="width: 75%"></div></div><span class="bar-value">450</span></div>
+                            <div class="chart-bar-container"><span class="bar-label">Highway Bend</span><div class="chart-bar-bg"><div class="chart-bar-fill" style="width: 55%"></div></div><span class="bar-value">330</span></div>
+                            <div class="chart-bar-container"><span class="bar-label">Rural Road</span><div class="chart-bar-bg"><div class="chart-bar-fill" style="width: 40%"></div></div><span class="bar-value">240</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Life Expectancy Demo Modal -->
+    <div id="demo-modal-life-expectancy" class="demo-modal">
+        <div class="demo-modal-content glass-card">
+            <span class="demo-modal-close" data-close="life-expectancy">&times;</span>
+            <h2 class="demo-modal-title"><i class="fa-solid fa-heart-pulse"></i> Life Expectancy Regression Predictor</h2>
+            <div class="demo-modal-underline"></div>
+            
+            <div class="demo-grid">
+                <div class="demo-panel-controls">
+                    <h3>Regression Model Variables</h3>
+                    <div class="demo-control-group">
+                        <label for="school-slider">Education / Schooling (Years): <span id="school-val">12</span></label>
+                        <input type="range" id="school-slider" min="2" max="20" step="1" value="12">
+                    </div>
+                    <div class="demo-control-group">
+                        <label for="gdp-slider">GDP Per Capita (USD): $<span id="gdp-val">12,000</span></label>
+                        <input type="range" id="gdp-slider" min="500" max="80000" step="500" value="12000">
+                    </div>
+                    <div class="demo-control-group">
+                        <label for="health-slider">Healthcare Budget (% of GDP): <span id="health-val">6</span>%</label>
+                        <input type="range" id="health-slider" min="1" max="20" step="0.5" value="6">
+                    </div>
+                </div>
+                
+                <div class="demo-panel-results prediction-result-box">
+                    <h3>Regression Prediction Outcome</h3>
+                    <div class="prediction-display">
+                        <span class="prediction-title">Predicted Life Expectancy</span>
+                        <div class="prediction-output"><span id="expectancy-result">73.6</span> <span class="unit">Years</span></div>
+                    </div>
+                    <div class="prediction-formula">
+                        <code>LifeExpectancy = 50 + (Schooling * 1.1) + (log10(GDP) * 2.8) + (Healthcare * 0.4)</code>
+                        <p class="formula-caption">Real-time linear regression simulator running on client-side JS.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Online Shopper Demo Modal -->
+    <div id="demo-modal-online-shopper" class="demo-modal">
+        <div class="demo-modal-content glass-card">
+            <span class="demo-modal-close" data-close="online-shopper">&times;</span>
+            <h2 class="demo-modal-title"><i class="fa-solid fa-cart-shopping"></i> Online Visitor Purchase Intent Classifier</h2>
+            <div class="demo-modal-underline"></div>
+            
+            <div class="demo-grid">
+                <div class="demo-panel-controls">
+                    <h3>Session Attributes</h3>
+                    <div class="demo-control-group">
+                        <label for="pages-slider">Product Pages Visited: <span id="pages-val">5</span></label>
+                        <input type="range" id="pages-slider" min="0" max="40" step="1" value="5">
+                    </div>
+                    <div class="demo-control-group">
+                        <label for="duration-slider">Total Duration (Minutes): <span id="duration-val">8</span></label>
+                        <input type="range" id="duration-slider" min="0" max="60" step="1" value="8">
+                    </div>
+                    <div class="demo-control-group">
+                        <label for="val-slider">Page Value Index: <span id="val-val">15</span></label>
+                        <input type="range" id="val-slider" min="0" max="150" step="5" value="15">
+                    </div>
+                </div>
+                
+                <div class="demo-panel-results prediction-result-box">
+                    <h3>Classification Prediction</h3>
+                    <div class="prediction-display">
+                        <span class="prediction-title">Purchase Probability</span>
+                        <div class="prediction-output-prob"><span id="probability-result">38%</span></div>
+                        <div class="probability-bar-bg"><div class="probability-bar-fill" id="prob-fill" style="width: 38%"></div></div>
+                        <div class="classification-badge" id="buyer-badge">JUST BROWSING</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Spotify Song Demo Modal -->
+    <div id="demo-modal-spotify" class="demo-modal">
+        <div class="demo-modal-content glass-card">
+            <span class="demo-modal-close" data-close="spotify">&times;</span>
+            <h2 class="demo-modal-title"><i class="fa-brands fa-spotify"></i> Song Cluster Segmentation</h2>
+            <div class="demo-modal-underline"></div>
+            
+            <div class="demo-grid">
+                <div class="demo-panel-controls">
+                    <h3>Audio Clustered Segment Info</h3>
+                    <div class="demo-control-group">
+                        <label for="cluster-selector">Select Song Segment</label>
+                        <select id="cluster-selector">
+                            <option value="0">Cluster 0: Chill Acoustic & Calm</option>
+                            <option value="1">Cluster 1: Electro Party & High Energy</option>
+                            <option value="2">Cluster 2: Hip-Hop / Beats & Rhythmic</option>
+                            <option value="3">Cluster 3: Classic Rock & Instrumental</option>
+                        </select>
+                    </div>
+                    <div class="cluster-specs">
+                        <div class="spec-metric"><span>Acousticness:</span> <strong id="spec-acoustic">0.82</strong></div>
+                        <div class="spec-metric"><span>Danceability:</span> <strong id="spec-dance">0.34</strong></div>
+                        <div class="spec-metric"><span>Energy:</span> <strong id="spec-energy">0.21</strong></div>
+                        <div class="spec-metric"><span>Average Tempo:</span> <strong id="spec-tempo">95 BPM</strong></div>
+                    </div>
+                </div>
+                
+                <div class="demo-panel-results">
+                    <h3>Segment Tracks & Cluster Plot</h3>
+                    <div class="cluster-plot-sim">
+                        <div class="plot-dot dot-cluster-0 active" style="top: 20%; left: 30%"></div>
+                        <div class="plot-dot dot-cluster-0 active" style="top: 25%; left: 22%"></div>
+                        <div class="plot-dot dot-cluster-1" style="top: 75%; left: 80%"></div>
+                        <div class="plot-dot dot-cluster-1" style="top: 80%; left: 70%"></div>
+                        <div class="plot-dot dot-cluster-2" style="top: 60%; left: 45%"></div>
+                        <div class="plot-dot dot-cluster-2" style="top: 52%; left: 58%"></div>
+                        <div class="plot-dot dot-cluster-3" style="top: 35%; left: 75%"></div>
+                        <div class="plot-dot dot-cluster-3" style="top: 40%; left: 62%"></div>
+                        <span class="plot-label label-x">PCA Component 1</span>
+                        <span class="plot-label label-y">PCA Component 2</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Retail Sales Demo Modal -->
+    <div id="demo-modal-retail-sales" class="demo-modal">
+        <div class="demo-modal-content glass-card">
+            <span class="demo-modal-close" data-close="retail-sales">&times;</span>
+            <h2 class="demo-modal-title"><i class="fa-solid fa-store"></i> Retail Sales KPI Dashboard</h2>
+            <div class="demo-modal-underline"></div>
+            
+            <div class="demo-grid">
+                <div class="demo-panel-controls">
+                    <h3>KPI Dashboard Filters</h3>
+                    <div class="demo-control-group">
+                        <label for="region-filter">Sales Region</label>
+                        <select id="region-filter">
+                            <option value="all">All Regions</option>
+                            <option value="north">North Region</option>
+                            <option value="south">South Region</option>
+                            <option value="east">East Region</option>
+                            <option value="west">West Region</option>
+                        </select>
+                    </div>
+                    <div class="demo-control-group">
+                        <label for="cat-filter">Product Category</label>
+                        <select id="cat-filter">
+                            <option value="all">All Categories</option>
+                            <option value="electronics">Electronics</option>
+                            <option value="apparel">Apparel & Fashion</option>
+                            <option value="grocery">Groceries</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="demo-panel-results">
+                    <h3>Calculated Metrics</h3>
+                    <div class="retail-kpis">
+                        <div class="kpi-box">
+                            <span class="kpi-num" id="sales-rev">$45,200</span>
+                            <span class="kpi-lbl">Gross Revenue</span>
+                        </div>
+                        <div class="kpi-box">
+                            <span class="kpi-num" id="sales-orders">640</span>
+                            <span class="kpi-lbl">Total Orders</span>
+                        </div>
+                        <div class="kpi-box">
+                            <span class="kpi-num" id="sales-aov">$70.62</span>
+                            <span class="kpi-lbl">Average Order Value (AOV)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Invoice Extraction Demo Modal -->
+    <div id="demo-modal-invoice-extraction" class="demo-modal">
+        <div class="demo-modal-content glass-card">
+            <span class="demo-modal-close" data-close="invoice-extraction">&times;</span>
+            <h2 class="demo-modal-title"><i class="fa-solid fa-file-invoice-dollar"></i> AI Invoice Information Extraction Simulator</h2>
+            <div class="demo-modal-underline"></div>
+            
+            <div class="demo-grid">
+                <div class="demo-panel-controls">
+                    <h3>Simulation Inputs</h3>
+                    <div class="demo-control-group">
+                        <label for="invoice-select">Select Invoice Template</label>
+                        <select id="invoice-select">
+                            <option value="inv1">Invoice #INV-2026-001 (TechCorp Solutions)</option>
+                            <option value="inv2">Invoice #INV-2026-042 (AeroSpace Manufacturing)</option>
+                            <option value="inv3">Invoice #INV-2026-109 (OfficeSupplies Co)</option>
+                        </select>
+                    </div>
+                    <div class="demo-control-group">
+                        <label for="ocr-slider">OCR Confidence Threshold: <span id="ocr-val">85</span>%</label>
+                        <input type="range" id="ocr-slider" min="50" max="100" step="5" value="85">
+                    </div>
+                    <div class="demo-control-group">
+                        <label>Extracted Raw Text Snippet</label>
+                        <div class="demo-raw-text-box" id="raw-ocr-text" style="background: var(--bg-primary); border: 1px solid var(--border-color); padding: 12px; border-radius: 8px; font-family: monospace; font-size: 0.8rem; height: 120px; overflow-y: auto; color: var(--text-secondary);">
+                            <!-- Will be updated by JS -->
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="demo-panel-results">
+                    <h3>Transformer & Regex Parsed Fields</h3>
+                    <div class="retail-kpis" style="gap: 10px;">
+                        <div class="kpi-box" style="text-align: left; padding: 10px 15px;">
+                            <span class="kpi-lbl" style="margin-top: 0;">Vendor Name</span>
+                            <span class="kpi-num" id="extracted-vendor" style="font-size: 1.2rem; font-weight: 600;">TechCorp Solutions</span>
+                        </div>
+                        <div class="kpi-box" style="text-align: left; padding: 10px 15px;">
+                            <span class="kpi-lbl" style="margin-top: 0;">Invoice Date</span>
+                            <span class="kpi-num" id="extracted-date" style="font-size: 1.2rem; font-weight: 600;">12/04/2026</span>
+                        </div>
+                        <div class="kpi-box" style="text-align: left; padding: 10px 15px;">
+                            <span class="kpi-lbl" style="margin-top: 0;">Calculated Total Amount</span>
+                            <span class="kpi-num" id="extracted-total" style="font-size: 1.5rem; color: var(--accent-primary);">$1,450.00</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" id="btn-export-csv" style="width: 100%; border-radius: 8px; padding: 10px 15px; font-size: 0.9rem;">
+                        <i class="fa-solid fa-file-csv"></i> Export Parsed Data to CSV
+                    </button>
+                    <div id="export-status" style="font-size: 0.85rem; text-align: center; color: #2ecc71; min-height: 20px; margin-top: 10px;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <p>&copy; 2026 Shamna Fathima . All rights reserved.</p>
+            </div>
+            <div class="footer-right">
+                <p>Designed with <i class="fa-solid fa-heart heart-color"></i> for Data Science</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>

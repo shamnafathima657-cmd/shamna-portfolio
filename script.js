@@ -8,14 +8,14 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================================================
     const themeToggleBtn = document.getElementById('theme-toggle');
     const htmlElement = document.documentElement;
-    const themeIcon = themeToggleBtn.querySelector('i');
+    const themeIcon = themeToggleBtn ? themeToggleBtn.querySelector('i') : null;
 
     // Get initial theme
     const savedTheme = localStorage.getItem('portfolio-theme') || 'dark';
     htmlElement.setAttribute('data-theme', savedTheme);
     updateThemeIcon(savedTheme);
 
-    themeToggleBtn.addEventListener('click', () => {
+    if (themeToggleBtn) themeToggleBtn.addEventListener('click', () => {
         const currentTheme = htmlElement.getAttribute('data-theme');
         const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
         
@@ -31,9 +31,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function updateThemeIcon(theme) {
         if (theme === 'dark') {
-            themeIcon.className = 'fas fa-sun';
+            if (themeIcon) themeIcon.className = 'fas fa-sun';
         } else {
-            themeIcon.className = 'fas fa-moon';
+            if (themeIcon) themeIcon.className = 'fas fa-moon';
         }
     }
 
@@ -73,11 +73,10 @@ document.addEventListener('DOMContentLoaded', () => {
     // ==========================================================================
     const typewriterElement = document.getElementById('typewriter');
     const words = [
-        "Data Solutions.", 
-        "Machine Learning Models.", 
-        "Predictive AI Systems.", 
-        "Interactive Dashboards.", 
-        "Data Insights."
+    "Data Insights.",
+    "Machine Learning Solutions.",
+    "Interactive Dashboards.",
+    "Data-Driven Applications."
     ];
     let wordIndex = 0;
     let charIndex = 0;
@@ -118,7 +117,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // Dynamic Particle / Constellation Canvas Background
     // ==========================================================================
     const canvas = document.getElementById('bg-canvas');
-    const ctx = canvas.getContext('2d');
+    const ctx = canvas ? canvas.getContext('2d') : null;
     
     let particlesArray = [];
     let numberOfParticles = 80;
@@ -267,157 +266,152 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // ==========================================================================
-    // GitHub Projects + Project Grid Filtering
+    // Portfolio Projects + Filtered Grid
     // ==========================================================================
-    const githubUsername = 'shamnafathima657-cmd';
     const projectsGrid = document.getElementById('projects-grid');
     const projectFilters = document.querySelector('.project-filters');
 
-    function escapeHtml(value) {
-        return String(value)
-            .replace(/&/g, '&amp;')
-            .replace(/</g, '&lt;')
-            .replace(/>/g, '&gt;')
-            .replace(/"/g, '&quot;')
-            .replace(/'/g, '&#39;');
+    const portfolioProjects = [
+     {
+        title: 'AI Invoice Information Extraction',
+        description: 'An intelligent document processing system that extracts structured invoice information using OCR, Regex, and Transformer-based text processing.',
+        category: 'dl',
+        badge: 'AI & NLP',
+        backgroundClass: 'ml-bg',
+        image: 'assets/images/invoice_extraction.jpg',
+        tags: ['Python', 'Transformer', 'Streamlit'],
+        github: 'https://github.com/shamnafathima657-cmd/AI-Invoice-Information-Extraction-Analytics.git',
+        demo: 'https://ai-invoice-information-extraction-analytics-g3idn795ucswcvwjvv.streamlit.app/'
+    },
+    
+    {
+        title: 'Life Expectancy Prediction',
+        description: 'A machine learning regression model that predicts life expectancy based on socio-economic and healthcare indicators.',
+        category: 'ml',
+        badge: 'Machine Learning',
+        backgroundClass: 'ml-bg',
+        image: 'assets/images/life_expectancy.jpg',
+        tags: ['Python', 'Machine Learning', 'Streamlit'],
+        github: 'https://github.com/shamnafathima657-cmd/life-expectancy-prediction-ml.git',
+        demo: 'https://life-expectancy-prediction-ml-wcgvxmqxuuksfhju6e2exg.streamlit.app/'
+    },
+
+    {
+        title: 'Online Shopper Purchase Prediction',
+        description: 'A classification model that predicts whether an online visitor is likely to make a purchase.',
+        category: 'ml',
+        badge: 'Machine Learning',
+        backgroundClass: 'ml-bg',
+        image: 'assets/images/online_shopper.jpg',
+        tags: ['Python', 'Machine Learning', 'Streamlit'],
+        github: 'https://github.com/shamnafathima657-cmd/online-shopper-purchase-prediction.git',
+        demo: 'https://online-shopper-purchase-prediction-gmutvvmvohuzi55renmbff.streamlit.app/'
+    },
+
+    {
+        title: 'Spotify Song Segmentation',
+        description: 'An unsupervised learning project that groups songs based on their audio characteristics and musical patterns.',
+        category: 'ml',
+        badge: 'Unsupervised Learning',
+        backgroundClass: 'clustering-bg',
+        image: 'assets/images/spotify_segmentation.jpg',
+        tags: ['Python', 'Clustering', 'Streamlit'],
+        github: 'https://github.com/shamnafathima657-cmd/spotify-song-segmentation.git',
+        demo: 'https://spotify-song-segmentation-hewshbkzwqd2yixki6icw7.streamlit.app/'
+    },
+    {
+        title: 'Road Accident Data Analysis',
+        description: 'An analytical study identifying accident patterns, severity trends, and high-risk conditions using data visualization.',
+        category: 'analytics',
+        badge: 'Data Analysis',
+        backgroundClass: 'analytics-bg',
+        image: 'assets/images/road_accident.jpg',
+        tags: ['Python', 'Excel', 'Power BI'],
+        github: 'https://github.com/shamnafathima657-cmd/road-accident-analysis.git',
+
     }
-
-    function getProjectCategory(repo) {
-        const text = `${repo.name} ${repo.description || ''} ${repo.topics ? repo.topics.join(' ') : ''}`.toLowerCase();
-
-        if (text.includes('cluster') || text.includes('segmentation') || text.includes('unsupervised')) {
-            return 'clustering';
-        }
-
-        if (text.includes('analysis') || text.includes('dashboard') || text.includes('bi') || text.includes('sales') || text.includes('visual')) {
-            return 'analytics';
-        }
-
-        return 'ml';
+   ];
+   function escapeHtml(value) {
+    return String(value)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
     }
+    function createProjectCard(project) {
+    const tagsMarkup = project.tags
+        .map(tag => `<span>${escapeHtml(tag)}</span>`)
+        .join('');
 
-    function getProjectBadge(category) {
-        if (category === 'analytics') return 'Analytics & BI';
-        if (category === 'clustering') return 'Unsupervised Learning';
-        return 'Machine Learning';
-    }
+    return `
+        <article class="project-card" data-category="${project.category}">
+            <div class="project-image-wrapper">
+              <img 
+                 src="${project.image}" 
+                alt="${project.title}"
+                class="project-image"
+           >
+        </div>
 
-    function getProjectBackground(category) {
-        if (category === 'analytics') return 'analytics-bg';
-        if (category === 'clustering') return 'clustering-bg';
-        return 'ml-bg';
-    }
+            <div class="project-info-content">
 
-    function createProjectCard(repo) {
-        const category = getProjectCategory(repo);
-        const badge = getProjectBadge(category);
-        const backgroundClass = getProjectBackground(category);
-        const title = repo.name.replace(/-/g, ' ');
-        const description = repo.description ? escapeHtml(repo.description) : 'Public repository showcasing data science and software work.';
-        const language = repo.language || 'Mixed';
-        const topics = (repo.topics || []).slice(0, 4).map(topic => `<span>${escapeHtml(topic)}</span>`).join('');
-        const tags = topics || `<span>${escapeHtml(language)}</span>`;
-        const updatedDate = new Date(repo.updated_at).toLocaleDateString('en', {
-            month: 'short',
-            day: 'numeric',
-            year: 'numeric'
-        });
-        const demoLink = repo.homepage
-            ? `<a href="${repo.homepage}" target="_blank" rel="noopener noreferrer" class="project-link-btn demo-btn">
-                    <i class="fa-solid fa-up-right-from-square"></i> Live Demo
-                </a>`
-            : '';
+                <h3 class="project-card-title">
+                    ${escapeHtml(project.title)}
+                </h3>
 
-        return `
-            <article class="project-card" data-category="${category}">
-                <div class="project-img-container ${backgroundClass}">
-                    <div class="project-badge">${badge}</div>
-                    <div class="project-banner-text">${escapeHtml(title)}</div>
+                <p class="project-card-desc">
+                    ${escapeHtml(project.description)}
+                </p>
+
+                <div class="project-tech-tags">
+                    ${tagsMarkup}
                 </div>
-                <div class="project-info-content">
-                    <h3 class="project-card-title">${escapeHtml(title)}</h3>
-                    <p class="project-card-desc">${description}</p>
-                    <div class="project-tech-tags">${tags}</div>
-                    <div class="project-highlights">
-                        <strong>Repository details</strong>
-                        <ul>
-                            <li>Language: ${escapeHtml(language)}</li>
-                            <li>Updated: ${updatedDate}</li>
-                            <li>Stars: ${repo.stargazers_count}</li>
-                        </ul>
-                    </div>
-                    <div class="project-links">
-                        <a href="${repo.html_url}" target="_blank" rel="noopener noreferrer" class="project-link-btn">
-                            <i class="fa-brands fa-github"></i> Code
+
+                <div class="project-links">
+
+                    ${
+                        project.github
+                        ? `
+                        <a href="${project.github}"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link-btn">
+                            <i class="fa-brands fa-github"></i>
+                            GitHub
                         </a>
-                        ${demoLink}
-                    </div>
-                </div>
-            </article>
-        `;
-    }
+                        `
+                        : ''
+                    }
 
-    function renderFallbackProjects() {
+                    ${
+                        project.demo
+                        ? `
+                        <a href="${project.demo}"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="project-link-btn demo-link">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            Live Demo
+                        </a>
+                        `
+                        : ''
+                    }
+
+                </div>
+
+            </div>
+
+        </article>
+    `;
+    }
+    function renderPortfolioProjects() {
         if (!projectsGrid) return;
-
-        projectsGrid.innerHTML = `
-            <article class="project-card" data-category="ml">
-                <div class="project-img-container ml-bg">
-                    <div class="project-badge">Featured Work</div>
-                    <div class="project-banner-text">Data Science Portfolio</div>
-                </div>
-                <div class="project-info-content">
-                    <h3 class="project-card-title">Portfolio projects</h3>
-                    <p class="project-card-desc">GitHub data is unavailable right now, so the latest public repositories will appear here after the next refresh.</p>
-                    <div class="project-links">
-                        <a href="https://github.com/${githubUsername}" target="_blank" rel="noopener noreferrer" class="project-link-btn">
-                            <i class="fa-brands fa-github"></i> Open GitHub
-                        </a>
-                    </div>
-                </div>
-            </article>
-        `;
+        projectsGrid.innerHTML = portfolioProjects.map(createProjectCard).join('');
     }
 
     async function loadGitHubProjects() {
-        if (!projectsGrid) return;
-
-        projectsGrid.innerHTML = `
-            <article class="project-card loading-card" data-category="all">
-                <div class="project-img-container analytics-bg">
-                    <div class="project-badge">Loading GitHub</div>
-                </div>
-                <div class="project-info-content">
-                    <h3 class="project-card-title">Loading your GitHub projects…</h3>
-                    <p class="project-card-desc">Your public repositories will appear here automatically when the page loads.</p>
-                </div>
-            </article>
-        `;
-
-        try {
-            const response = await fetch(`https://api.github.com/users/${githubUsername}/repos?type=owner&sort=updated&direction=desc&per_page=100`, {
-                headers: {
-                    Accept: 'application/vnd.github+json'
-                }
-            });
-
-            if (!response.ok) {
-                throw new Error(`GitHub request failed: ${response.status}`);
-            }
-
-            const repos = await response.json();
-            const visibleRepos = repos.filter(repo => !repo.fork && !repo.archived);
-
-            if (!visibleRepos.length) {
-                renderFallbackProjects();
-                return;
-            }
-
-            projectsGrid.innerHTML = visibleRepos.map(createProjectCard).join('');
-        } catch (error) {
-            console.warn('Unable to load GitHub projects:', error);
-            renderFallbackProjects();
-        }
+        renderPortfolioProjects();
     }
 
     if (projectFilters) {
@@ -974,11 +968,11 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Initialize all demos on script load
-    updateRoadAccidentDemo();
-    updateLifeExpectancyDemo();
-    updateOnlineShopperDemo();
-    updateSpotifyDemo();
-    updateRetailSalesDemo();
-    updateInvoiceExtractionDemo();
+    if (severitySelect && weatherSelect) updateRoadAccidentDemo();
+    if (schoolSlider && gdpSlider && healthSlider) updateLifeExpectancyDemo();
+    if (pagesSlider && durationSlider && valSlider) updateOnlineShopperDemo();
+    if (clusterSelect) updateSpotifyDemo();
+    if (regionSelect && catSelect) updateRetailSalesDemo();
+    if (invoiceSelect && ocrSlider) updateInvoiceExtractionDemo();
 
 });
